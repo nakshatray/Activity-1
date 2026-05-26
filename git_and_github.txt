@@ -1,0 +1,79 @@
+Git and GitHub:
+
+
+Git:
+Git is a distributed version control system used to track changes in
+source code during software development. It helps developers work
+together and manage project versions efficiently.
+
+Features of Git:
+
+-   Version control
+-   Branching and merging
+-   Fast performance
+-   Distributed development
+-   Tracking code history
+
+
+Common Git Commands:
+
+1.  git init Initializes a new Git repository.
+
+2.  git clone Copies a repository from GitHub.
+
+3.  git add . Adds files to staging area.
+
+4.  git commit -m “message” Saves changes with a message.
+
+5.  git push Uploads local changes to GitHub.
+
+6.  git pull Downloads latest changes from GitHub.
+
+
+GitHub:
+GitHub is a cloud-based platform that hosts Git repositories online. It
+allows developers to collaborate, store code, manage projects, and
+contribute to open-source software.
+
+Features of GitHub:
+
+-   Online repository hosting
+-   Team collaboration
+-   Pull requests
+-   Issue tracking
+-   GitHub Actions for automation
+
+Steps to Upload Static Website Files to GitHub:
+
+Open your browser and go to GitHub
+Click Sign Up to create an account.
+After creating the account, login to GitHub.
+On the home page, click the + icon at the top right corner.
+Click New repository.
+It will ask for Repository Name.
+Enter your project name
+Select repository type
+Click Create Repository.
+After repository creation, a new page will open.
+Click uploading an existing file.
+Drag and drop your static website files or click choose your files.
+Upload files like
+Wait until all files finish uploading.
+Scroll down to Commit changes section.
+Enter a message 
+Click Commit changes.
+Your static website files are now stored in GitHub repository.
+
+Advantages:
+
+-   Easy collaboration
+-   Backup of code online
+-   Better project management
+-   Supports teamwork
+-   Helps in tracking changes
+
+Conclusion:
+
+Git and GitHub are important tools for modern software development. Git
+helps manage code versions, while GitHub helps developers collaborate
+and share projects efficiently.

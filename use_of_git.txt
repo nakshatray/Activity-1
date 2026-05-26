@@ -1,0 +1,32 @@
+
+WHAT IS THE USE OF GIT
+
+Introduction:
+Git is a version control system used to track changes in files and source code during software development. It helps developers manage projects efficiently and work together as a team.
+
+Uses of Git:
+1. Tracks changes in code and files.
+2. Helps multiple developers work on the same project.
+3. Allows restoring previous versions of files.
+4. Supports branching and merging of code.
+5. Helps manage project history.
+6. Makes collaboration easier.
+7. Prevents data loss by maintaining backups.
+
+Advantages of Git:
+- Fast and efficient
+- Open-source tool
+- Easy collaboration
+- Secure version tracking
+- Widely used in software companies
+
+Common Git Commands:
+- git init
+- git add
+- git commit
+- git push
+- git pull
+- git clone
+
+Conclusion:
+Git is an essential tool for developers and students. It helps in managing code, tracking changes, and collaborating with teams effectively.
